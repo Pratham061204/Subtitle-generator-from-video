@@ -1,0 +1,8 @@
+faster-whisper
+gradio
+pydub
+pysrt
+ffmpeg-python
+tqdm
+torch
+edge-tts
