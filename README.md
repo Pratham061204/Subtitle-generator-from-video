@@ -17,7 +17,7 @@ Check out the configuration reference at https://huggingface.co/docs/hub/spaces-
 Automatic subtitle generation from video files using **faster-whisper** (CTranslate2 int8).  
 Produces a downloadable `.srt` file and optionally burns subtitles directly into an `.mp4`.
 
-**Live demo:** [Hugging Face Space](#) *(replace with your Space URL)*
+**Live demo:** [(https://huggingface.co/spaces/Pratham06/llmsubtitlegen)](#) *(replace with your Space URL)*
 
 ---
 
